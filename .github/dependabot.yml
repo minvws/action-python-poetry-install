@@ -4,3 +4,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+  - package-ecosystem: pip
+    directory: /__tests__/data
+    schedule:
+      interval: weekly
+    versioning-strategy: increase
