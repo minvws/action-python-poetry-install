@@ -37,7 +37,7 @@ In this basic example, the workflow is executed automatically on push to the `ma
 
 The action has the following inputs:
 
-- `python_version`: which version of Python to use. For example `"3.11"` or `">=3.9 <3.14"`.
+- `python_version`: which version of Python to use. For example `"3.11"` or `">=3.11 <3.16"`.
 
 ## Contributing
 
