@@ -1,0 +1,52 @@
+publiccodeYmlVersion: "0.8"
+name: Python Poetry Install GitHub Action
+url: https://github.com/minvws/action-python-poetry-install
+softwareType: addon
+developmentStatus: stable
+
+platforms:
+  - linux
+
+categories:
+  - it-development
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: Python Poetry Install GitHub Action
+    shortDescription: >-
+      GitHub Action that sets up Python and Poetry and installs and caches the
+      Poetry dependencies of a project.
+    longDescription: |
+      Python Poetry Install is a reusable GitHub Action for Python projects
+      that use Poetry. It installs Poetry, sets up the requested Python
+      version with a Poetry dependency cache, and installs the project's
+      dependencies with poetry install. It is tested on several Ubuntu runner
+      versions with Python 3.11 up to 3.15.
+    documentation: https://github.com/minvws/action-python-poetry-install#readme
+    features:
+      - Installs Poetry
+      - Sets up the requested Python version
+      - Caches Poetry dependencies
+      - Installs the project dependencies with poetry install
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+dependsOn:
+  proprietary:
+    - name: GitHub Actions
